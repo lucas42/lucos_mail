@@ -1,5 +1,5 @@
 FROM lucas42/lucos_navbar:2.3.2 as navbar
-FROM httpd:2.4-alpine
+FROM httpd:2.4.72-alpine
 ARG VERSION
 ENV VERSION=$VERSION
 

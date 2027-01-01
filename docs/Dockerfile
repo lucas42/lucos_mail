@@ -1,4 +1,4 @@
-FROM lucas42/lucos_navbar:2.3.4 as navbar
+FROM lucas42/lucos_navbar:2.3.5 as navbar
 FROM httpd:2.4.72-alpine
 ARG VERSION
 ENV VERSION=$VERSION
